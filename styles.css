@@ -10,3 +10,8 @@ button{min-height:42px}input,select,textarea{font:inherit;max-width:100%;padding
 
 /* v2.0 integrated dashboard */
 .role-line{display:block;margin-top:9px;color:#e6f0e8;font-size:12px}.dashboard-session{font-size:20px!important}.dashboard-modules{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.module-tile{display:flex;flex-direction:column;align-items:flex-start;gap:6px;min-height:86px;text-align:left;background:#f7faf6;color:#174b35;border:1px solid #dce8dc;padding:15px;border-radius:12px}.module-tile:hover{background:#edf5ec;border-color:#b9d0bc}.module-tile strong{font-size:15px}.module-tile span{font-size:12px;color:#718177}@media(max-width:760px){.dashboard-modules{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* School logo branding: 67 x 67 mm source asset */
+.school-logo{display:block;object-fit:contain;background:#fff;border-radius:50%;padding:2px}.login-logo{width:150px;height:150px;margin:0 auto 8px}.sidebar-logo{width:76px;height:76px;margin:0 auto 10px}.brand{text-align:center}.dashboard-logo{width:86px;height:86px;margin-bottom:12px;border:2px solid #e9c76b}.welcome{position:relative}
+
+.print-brand{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:8px}.print-brand img{width:48px;height:48px;object-fit:contain}.print-brand h1{margin:0}.head img{width:8mm;height:8mm;object-fit:contain;vertical-align:middle;margin-right:2mm;border-radius:50%}
